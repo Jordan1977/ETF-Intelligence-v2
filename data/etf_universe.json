@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "count": 11,
   "disclaimer": "Univers demonstratif construit a partir de sources publiques. Ne reproduit pas la composition reelle des portefeuilles Yomoni.",
   "etfs": [
@@ -34,8 +34,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 20.8109,
+        "volatility_1y": 14.7471,
+        "max_drawdown_1y": -21.6564,
+        "sharpe_1y": 0.7099,
+        "tracking_difference_1y": -5.5478,
+        "tracking_error_1y": 16.8164,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -69,8 +76,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 21.7124,
+        "volatility_1y": 14.7647,
+        "max_drawdown_1y": -21.5907,
+        "sharpe_1y": 0.7355,
+        "tracking_difference_1y": -4.6463,
+        "tracking_error_1y": 16.7515,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -104,8 +118,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 21.401,
+        "volatility_1y": 14.7212,
+        "max_drawdown_1y": -21.5883,
+        "sharpe_1y": 0.7338,
+        "tracking_difference_1y": -4.9577,
+        "tracking_error_1y": 16.7592,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -139,8 +160,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 19.2898,
+        "volatility_1y": 15.9533,
+        "max_drawdown_1y": -23.3674,
+        "sharpe_1y": 0.6306,
+        "tracking_difference_1y": -2.168,
+        "tracking_error_1y": 17.8823,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -174,8 +202,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 21.29,
+        "volatility_1y": 16.1681,
+        "max_drawdown_1y": -23.3272,
+        "sharpe_1y": 0.7014,
+        "tracking_difference_1y": -3.0507,
+        "tracking_error_1y": 17.9158,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -209,8 +244,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 18.5293,
+        "volatility_1y": 15.8756,
+        "max_drawdown_1y": -23.2847,
+        "sharpe_1y": 0.6107,
+        "tracking_difference_1y": -2.9284,
+        "tracking_error_1y": 17.7065,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -244,8 +286,15 @@
       "last_verified": "2026-07-20",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 32.9497,
+        "volatility_1y": 14.153,
+        "max_drawdown_1y": -16.1798,
+        "sharpe_1y": 1.0694,
+        "tracking_difference_1y": 7.5783,
+        "tracking_error_1y": 1.4545,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -279,8 +328,15 @@
       "last_verified": "2026-07-21",
       "verification_status": "partial",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 26.2278,
+        "volatility_1y": 14.2863,
+        "max_drawdown_1y": -16.6002,
+        "sharpe_1y": 0.8804,
+        "tracking_difference_1y": null,
+        "tracking_error_1y": null,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -314,8 +370,15 @@
       "last_verified": "2026-07-21",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 41.3823,
+        "volatility_1y": 22.1194,
+        "max_drawdown_1y": -23.069,
+        "sharpe_1y": 0.8935,
+        "tracking_difference_1y": null,
+        "tracking_error_1y": null,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     },
     {
@@ -384,8 +447,15 @@
       "last_verified": "2026-07-21",
       "verification_status": "verified",
       "metrics": {
-        "status": "not_computed",
-        "as_of": null
+        "status": "computed",
+        "as_of": "2026-11-30",
+        "return_1y": 37.0634,
+        "volatility_1y": 24.3547,
+        "max_drawdown_1y": -34.8606,
+        "sharpe_1y": 0.7694,
+        "tracking_difference_1y": null,
+        "tracking_error_1y": null,
+        "note": "Le proxy d'indice n'est pas necessairement le benchmark officiel (ecarts devise/dividendes possibles)."
       }
     }
   ]
